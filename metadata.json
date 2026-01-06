@@ -1,0 +1,7 @@
+{
+  "name": "Rebook UPNM",
+  "description": "A dedicated used textbook marketplace for Universiti Pertahanan Nasional Malaysia students, categorized by faculty with secure chat and QR payment integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
